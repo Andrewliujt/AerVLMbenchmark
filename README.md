@@ -3,8 +3,8 @@
 AerVLM is an aviation-oriented vision-language benchmark and training pipeline. It is designed to help researchers evaluate and improve multimodal models on aircraft recognition, airport operations, and aviation-domain reasoning.
 
 - **GitHub repository:** [Andrewliujt/AerVLMbenchmark](https://github.com/Andrewliujt/AerVLMbenchmark)
-- **Benchmark assets and code:** [Baidu Netdisk](https://pan.baidu.com/s/1qPQKmvhLM35udPsnBQyJdw?pwd=gknr)
-- **Access code:** `gknr`
+- **Benchmark assets and code:** [Baidu Netdisk](https://pan.baidu.com/s/18H19HhWMRfjpPFV1zymU6w?pwd=refg)
+- **Access code:** `refg`
 
 ## Benchmark Overview
 
