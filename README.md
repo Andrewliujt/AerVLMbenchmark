@@ -60,11 +60,7 @@ The DPO records contain the original conversation, a `chosen` response, and a `r
 
 ![Generated DPO data sample](图片/48a24753-3f1b-4353-9cb7-783f633c6fd1.png)
 
-The four screenshots above are stored in the [`图片/`](图片/) directory. They document the prompt design and the generated SFT/DPO record structure used by the benchmark.
-
 ## IYOLO and ECAM
-
-The released detector code supports an 81-class aircraft taxonomy. The IYOLO configuration modifies YOLO12 with pinwheel-shaped convolutions (`PConv`) and multi-dilated local attention (`MultiDilatelocalAttention`). The package also provides the efficient multi-scale convolutional attention block (`ECAM/EMCAD`) and reusable detector utilities.
 
 The multimodal assistant pipeline connects the detector and language model:
 
@@ -78,15 +74,9 @@ Input image
     -> grounded aviation response
 ```
 
-The downloadable implementation includes the 81-class labels, the modified YOLO12/IYOLO configuration, detection and training scripts, and Qwen-Agent integration.
-
 ## Training Configuration
 
 The reported model was trained in three runs with random seeds `123`, `456`, and `789`. The resulting checkpoints can be evaluated independently to measure seed sensitivity and report variance.
-
-## Implementation Access
-
-Download the implementation directory from the Baidu Netdisk package and follow the usage notes included with the code. The local inference service can be launched with vLLM; vLLM is officially supported on Linux/WSL2, so Windows users should run the service inside WSL2.
 
 ## Question Examples
 
