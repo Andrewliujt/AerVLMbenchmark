@@ -29,7 +29,7 @@ The Baidu Netdisk package contains the materials required to reproduce and exten
 
 - Prompt templates for supervised fine-tuning (SFT) and direct preference optimization (DPO)
 - The canonical 81-class aircraft label list
-- IYOLO detector and ECAM/EMCAD implementation code
+- IYOLO detector and ECAM implementation code
 - Random seeds used by the reported experiments
 
 The implementation code is distributed as a separate directory in the same Baidu Netdisk package. This GitHub repository is reserved for benchmark documentation, prompt design, and generated-data examples.
